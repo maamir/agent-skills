@@ -1,0 +1,26 @@
+{
+  "name": "code-reviewer",
+  "slug": "code-reviewer",
+  "version": "1.0.0",
+  "description": "Performs structured code reviews covering correctness, security,\nperformance, and code style. Produces a consistent, actionable\nreport with severity-ranked findings. Activate when the user\nasks to review code, check code quality, audit a function,\nor says \"LGTM?\" or \"review this\".",
+  "category": "coding",
+  "tags": [
+    "code-review",
+    "quality",
+    "security",
+    "best-practices"
+  ],
+  "license": "MIT",
+  "author": "maamir746",
+  "compatibleAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli"
+  ],
+  "allowedTools": [
+    "read"
+  ],
+  "networkAccess": false,
+  "trustStatus": "community",
+  "downloadedAt": "2026-04-03T16:34:50.042Z"
+}
